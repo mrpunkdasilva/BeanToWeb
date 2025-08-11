@@ -1,4 +1,4 @@
-# Coffee Website Project ☕
+# BeanToWeb Project ☕
 
 <p>This is a project where I built a responsive website for a fictional coffee shop using HTML5, CSS3 (Flexbox and Grid) and JavaScript.</p>
 
